@@ -1,0 +1,5 @@
+Neon Skies - Core v1.7.pdf
+__pycache__/
+*.pyc
+*.db
+.env

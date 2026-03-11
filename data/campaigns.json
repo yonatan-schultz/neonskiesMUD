@@ -1,0 +1,20 @@
+[
+  {
+    "id": "dawnbreaker",
+    "title": "The Dawnbreaker Protocol",
+    "description": "A four-part campaign. Someone is building something in Rook City's dark corners — something that predates the current corp-state order. A chain of contacts, dives, and betrayals leads to a buried truth about the city itself.",
+    "entry_quest_id": "db_act1_dead_channel"
+  },
+  {
+    "id": "blitzer_rising",
+    "title": "Blitzer Rising",
+    "description": "A two-part side-campaign following the Blitzer faction's bid to seize control of Terryton's Worker Blocks. Choose a side — or play both.",
+    "entry_quest_id": "bz_act1_the_count"
+  },
+  {
+    "id": "valkyrie_protocols",
+    "title": "The Valkyrie Protocols",
+    "description": "A three-part Valkyrie campaign. A ghost signal from a dead operative, a clean-room conspiracy, and a terminus that could rewrite the faction balance of Rook City forever.",
+    "entry_quest_id": "vk_act1_ghost_signal"
+  }
+]

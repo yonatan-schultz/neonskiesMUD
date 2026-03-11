@@ -1,0 +1,504 @@
+[
+  {
+    "id": "job_extraction_01",
+    "title": "Engram Extraction",
+    "giver_npc_id": "ember",
+    "hook_hint": "There's a name that needs pulling off the secNet. Someone powerful reset their engram to disappear — but the old signature is still cached. Find it before they wipe it for good.",
+    "broker_only": false,
+    "omni_level_required": 2,
+    "reward_unicreds": 3000,
+    "reward_item_ids": ["silica", "silica"],
+    "reward_dev_pts": 1,
+    "faction_rewards": {"independent": 1},
+    "stages": [
+      {
+        "description": "Ember's contact has an encrypted hash with the old engram signature cached somewhere on the secNet.",
+        "objective": "Dive to secNet (Level 2) and execute a Raid to extract the engram cache.",
+        "completion_key": "raid_2_engram_extraction"
+      },
+      {
+        "description": "Deliver the extracted data to Ember at Broken Wings.",
+        "objective": "Return to Ember in Earthward and TALK to her to deliver the hash.",
+        "completion_key": "deliver_ember"
+      }
+    ]
+  },
+  {
+    "id": "job_pillar_to_fall",
+    "title": "Pillar to Fall",
+    "giver_npc_id": "broker_tess",
+    "hook_hint": "PatrioTech Corp has a server cluster on the subNet. A certain government contract stored there would ruin the right people — if it were made public. The client wants it. You get the seed, you do the dive, you get paid.",
+    "broker_only": true,
+    "omni_level_required": 4,
+    "reward_unicreds": 8000,
+    "reward_item_ids": ["battlemacro"],
+    "reward_dev_pts": 2,
+    "faction_rewards": {"corporate": -1, "independent": 1},
+    "stages": [
+      {
+        "description": "Tess has provided the seed — a project codename. The data is on PatrioTech's subNet cluster.",
+        "objective": "Obtain the seed from Tess, then dive to subNet (Level 4) and Raid the PatrioTech server.",
+        "completion_key": "raid_4_patriotech_contract"
+      },
+      {
+        "description": "The data must be dropped at a dead-drop on the darkNet.",
+        "objective": "Dive to darkNet (Level 3) and Raid the dead-drop node to deliver the data.",
+        "completion_key": "raid_3_dead_drop"
+      },
+      {
+        "description": "Return to Tess for payment.",
+        "objective": "Return to Broken Wings and collect your payment from Tess.",
+        "completion_key": "deliver_broker_tess"
+      }
+    ]
+  },
+  {
+    "id": "job_corp_espionage",
+    "title": "Industrial Secrets",
+    "giver_npc_id": "broker_felix",
+    "hook_hint": "A competitor wants their rival's product development files. Corporate server, Level 4. Clean extraction. No bodies, no trails. Felix's clients pay well for professionalism.",
+    "broker_only": true,
+    "omni_level_required": 4,
+    "reward_unicreds": 6000,
+    "reward_item_ids": ["code_slab", "silica"],
+    "reward_dev_pts": 1,
+    "faction_rewards": {"corporate": 1},
+    "stages": [
+      {
+        "description": "The seed is a project designation number. The target is a corporate server cluster on the subNet.",
+        "objective": "Dive to subNet (Level 4) and Raid the corporate server to extract product files.",
+        "completion_key": "raid_4_corp_files"
+      },
+      {
+        "description": "Return the extracted files to Felix in Downtown.",
+        "objective": "Return to Felix and TALK to him to deliver the files.",
+        "completion_key": "deliver_broker_felix"
+      }
+    ]
+  },
+  {
+    "id": "job_peoples_medicine",
+    "title": "The People's Medicine",
+    "giver_npc_id": "plant_foreman",
+    "hook_hint": "Something wrong at Plant Seven in New Horizon. Workers getting sick — system shocks no patcher can explain. The manifest shows a crate that shouldn't exist. Someone's running something through the recycling facility.",
+    "broker_only": false,
+    "omni_level_required": null,
+    "reward_unicreds": 4000,
+    "reward_item_ids": ["chromed_plating"],
+    "reward_dev_pts": 1,
+    "faction_rewards": {"worker": 2, "blitzers": -1},
+    "stages": [
+      {
+        "description": "Foreman Osk believes a doctored shipment is being processed at Plant Seven. Investigate.",
+        "objective": "Search the New Horizon factory — LOOK around and TAKE any suspicious items you find.",
+        "completion_key": "investigate_factory"
+      },
+      {
+        "description": "Trace the crate's origin. It came from someone on the underNet.",
+        "objective": "Dive to underNet (Level 1) and Raid the shipment manifest server.",
+        "completion_key": "raid_1_shipment_manifest"
+      },
+      {
+        "description": "The trail leads back to a Blitzer contact. Confront Krum in Terryton.",
+        "objective": "Find Krum in Terryton Deep Wash and TALK to him — or take him down.",
+        "completion_key": "confront_blitzer_lieutenant"
+      },
+      {
+        "description": "Report back to Foreman Osk.",
+        "objective": "Return to Plant Seven and TALK to Foreman Osk.",
+        "completion_key": "deliver_plant_foreman"
+      }
+    ]
+  },
+  {
+    "id": "job_poison_within",
+    "title": "Poison Within",
+    "giver_npc_id": "patcher_lisette",
+    "hook_hint": "Three patients in a week with identical cybernecrosis symptoms but no prior Infusion complications. Someone is deliberately triggering it. Lisette needs someone to find out who — and stop them.",
+    "broker_only": false,
+    "omni_level_required": 3,
+    "reward_unicreds": 5000,
+    "reward_item_ids": ["salve", "salve", "salve"],
+    "reward_dev_pts": 2,
+    "faction_rewards": {"independent": 1, "corporate": -1},
+    "stages": [
+      {
+        "description": "Lisette has patient records that are encrypted Level 2. She needs the encryption broken.",
+        "objective": "Dive to secNet (Level 2) and Raid to decrypt Lisette's patient records.",
+        "completion_key": "raid_2_patient_records"
+      },
+      {
+        "description": "The records point to a black-market booster batch. The supplier communicates on darkNet.",
+        "objective": "Dive to darkNet (Level 3) and Raid the supplier's communication node.",
+        "completion_key": "raid_3_supplier_comms"
+      },
+      {
+        "description": "The supplier must be dealt with or turned over to a Broker.",
+        "objective": "Find the supplier's realspace identity and confront them, or bring the data to a Broker.",
+        "completion_key": "resolve_supplier"
+      },
+      {
+        "description": "Return to Lisette with proof.",
+        "objective": "Return to Delmont Clinic and TALK to Lisette.",
+        "completion_key": "deliver_patcher_lisette"
+      }
+    ]
+  },
+  {
+    "id": "job_open_season",
+    "title": "Open Season",
+    "giver_npc_id": "blitzer_captain",
+    "hook_hint": "There's an informant in the Worker Blocks feeding corporate data to OniCorp. The Blitzers want them found and silenced — quietly. No bodies, just a message. Jax is willing to pay for discretion.",
+    "broker_only": false,
+    "omni_level_required": null,
+    "reward_unicreds": 3500,
+    "reward_item_ids": ["battlemacro"],
+    "reward_dev_pts": 1,
+    "faction_rewards": {"blitzers": 1, "corporate": -1},
+    "stages": [
+      {
+        "description": "Jax believes the informant is hiding in Terryton's Worker Blocks, north of the alley.",
+        "objective": "Find Rhen in Terryton Worker Blocks and subdue them in combat.",
+        "completion_key": "subdue_informant_rhen"
+      },
+      {
+        "description": "Return to Jax with confirmation.",
+        "objective": "Return to Blitzer Command and TALK to Jax to report completion.",
+        "completion_key": "deliver_blitzer_captain"
+      }
+    ]
+  },
+  {
+    "id": "job_dark_signal",
+    "title": "Dark Signal",
+    "giver_npc_id": "news_editor",
+    "hook_hint": "Rook City Wire has evidence that OniCorp is running an illegal surveillance operation. Vera-Sun needs physical proof pulled from the OniCorp server annex in Arcadia. This requires someone who can crack a hardened node and stay clean long enough to get out.",
+    "broker_only": false,
+    "omni_level_required": 4,
+    "reward_unicreds": 7500,
+    "reward_item_ids": ["rootkit", "silica", "silica"],
+    "reward_dev_pts": 2,
+    "faction_rewards": {"independent": 1, "corporate": -2},
+    "stages": [
+      {
+        "description": "The OniCorp server annex in Arcadia is a hardened node. You need to Interface sync it from inside the room.",
+        "objective": "Go to the OniCorp Server Annex in Arcadia and use SYNC INTERFACE to access it.",
+        "completion_key": "interface_arcadia_server"
+      },
+      {
+        "description": "The full data cache is stored on OniCorp's subNet cluster. Raid it to extract the surveillance files.",
+        "objective": "Dive to subNet (Level 4) and execute a Raid to pull the surveillance archive.",
+        "completion_key": "raid_4_dark_signal"
+      },
+      {
+        "description": "Return the data to Vera-Sun at Rook City Wire.",
+        "objective": "Return to the Downtown Newsroom and TALK to Vera-Sun to deliver the archive.",
+        "completion_key": "deliver_news_editor"
+      }
+    ]
+  },
+  {
+    "id": "job_deep_net",
+    "title": "How Deep Goes The Rabbit Hole",
+    "giver_npc_id": "netsage_vera",
+    "hook_hint": "There are six OmniNet levels. Everyone knows that. Vera doesn't think everyone's right. She wants a team to go to Level 5 and look for the seams — the places where the architecture doesn't quite add up. She's willing to pay for that data.",
+    "broker_only": false,
+    "omni_level_required": 5,
+    "reward_unicreds": 10000,
+    "reward_item_ids": ["battlemacro", "rootkit"],
+    "reward_dev_pts": 3,
+    "faction_rewards": {"independent": 2},
+    "stages": [
+      {
+        "description": "Vera needs eyes on the milNet boundary. Survive a Raid at Level 5.",
+        "objective": "Dive to milNet (Level 5) and Raid — survive the hazard and return data.",
+        "completion_key": "raid_5_boundary_scan"
+      },
+      {
+        "description": "Return the boundary scan data to Vera.",
+        "objective": "Return to The Burrow and TALK to Vera.",
+        "completion_key": "deliver_netsage_vera"
+      }
+    ]
+  },
+
+  {
+    "id": "db_act1_dead_channel",
+    "title": "Dead Channel",
+    "giver_npc_id": "ember",
+    "hook_hint": "Someone left a message on a dead secNet node — a node that's been offline for three years. It's addressed to an engram that doesn't exist in the registry. Ember wants to know who's talking to ghosts.",
+    "broker_only": false,
+    "omni_level_required": 2,
+    "reward_unicreds": 3500,
+    "reward_item_ids": ["rootkit"],
+    "reward_dev_pts": 1,
+    "campaign_id": "dawnbreaker",
+    "prerequisite_quest_id": null,
+    "unlocks_quest_ids": ["db_act2_the_signal_beneath"],
+    "stages": [
+      {
+        "description": "The dead node is cached on the secNet. Pull whatever's still there before it's scrubbed.",
+        "objective": "Dive to secNet (Level 2) and Raid the dead channel node.",
+        "completion_key": "raid_2_dead_channel"
+      },
+      {
+        "description": "The message fragment mentions a physical location — a storage unit in New Horizon. Investigate.",
+        "objective": "Travel to the New Horizon Industrial Zone and LOOK around for anything unusual.",
+        "completion_key": "investigate_nh_storage"
+      },
+      {
+        "description": "Return to Ember with what you found.",
+        "objective": "Return to Ember at Broken Wings and TALK to her.",
+        "completion_key": "deliver_ember_db1"
+      }
+    ]
+  },
+  {
+    "id": "db_act2_the_signal_beneath",
+    "title": "The Signal Beneath",
+    "giver_npc_id": "netsage_vera",
+    "hook_hint": "Ember passed your name to Vera. The data you pulled has a carrier frequency baked into the noise — a pattern that shouldn't exist at Level 2. Vera thinks it's a beacon. She needs someone to find what it's pointing at.",
+    "broker_only": false,
+    "omni_level_required": 3,
+    "reward_unicreds": 5000,
+    "reward_item_ids": ["mindlance", "coldboot"],
+    "reward_dev_pts": 2,
+    "campaign_id": "dawnbreaker",
+    "prerequisite_quest_id": "db_act1_dead_channel",
+    "unlocks_quest_ids": ["db_act3_the_locked_room"],
+    "stages": [
+      {
+        "description": "The carrier frequency resolves at darkNet depth. Something is broadcasting from Level 3.",
+        "objective": "Dive to darkNet (Level 3) and Raid the beacon source.",
+        "completion_key": "raid_3_dawnbreaker_beacon"
+      },
+      {
+        "description": "The beacon is a relay — the origin is somewhere in Arcadia. Someone with physical access set this up. Find the relay hardware.",
+        "objective": "Go to the Arcadia server district and SYNC the relay terminal.",
+        "completion_key": "sync_arcadia_relay"
+      },
+      {
+        "description": "The terminal logs have a name — a decommissioned OniCorp research engram. Vera needs to know if it's still active.",
+        "objective": "Return to Vera at The Burrow and TALK to her.",
+        "completion_key": "deliver_netsage_vera_db2"
+      }
+    ]
+  },
+  {
+    "id": "db_act3_the_locked_room",
+    "title": "The Locked Room",
+    "giver_npc_id": "broker_felix",
+    "hook_hint": "The decommissioned engram traces to a sealed OniCorp research partition — a Level 4 subNet cluster that was never officially decommissioned, just locked. Felix has a client who wants the contents. The timing is not a coincidence.",
+    "broker_only": false,
+    "omni_level_required": 4,
+    "reward_unicreds": 8000,
+    "reward_item_ids": ["biosflash", "nodejump"],
+    "reward_dev_pts": 2,
+    "campaign_id": "dawnbreaker",
+    "prerequisite_quest_id": "db_act2_the_signal_beneath",
+    "unlocks_quest_ids": ["db_act4_protocol_zero"],
+    "stages": [
+      {
+        "description": "The partition is hardened. You'll need to crack it from inside. Get into the OniCorp annex first.",
+        "objective": "Go to the OniCorp Server Annex in Arcadia and SYNC INTERFACE to access the locked partition.",
+        "completion_key": "interface_arcadia_locked_partition"
+      },
+      {
+        "description": "The partition is open. Pull everything before the system auto-seals.",
+        "objective": "Dive to subNet (Level 4) and Raid the sealed research archive.",
+        "completion_key": "raid_4_locked_room"
+      },
+      {
+        "description": "Something in the archive triggered an alarm. A corporate response is inbound — and Felix is already nervous. Deliver the data fast.",
+        "objective": "Return to Felix in Downtown and TALK to him immediately.",
+        "completion_key": "deliver_broker_felix_db3"
+      }
+    ]
+  },
+  {
+    "id": "db_act4_protocol_zero",
+    "title": "Protocol Zero",
+    "giver_npc_id": "netsage_vera",
+    "hook_hint": "The archive contained a single file: a blueprint for a signal architecture that predates the OmniNet by forty years. A dead scientist's life work, locked away. Vera knows what it is. She won't say it over comms. Find her — in person.",
+    "broker_only": false,
+    "omni_level_required": 5,
+    "reward_unicreds": 15000,
+    "reward_item_ids": ["battlemacro", "rootkit", "mindlance"],
+    "reward_dev_pts": 4,
+    "campaign_id": "dawnbreaker",
+    "prerequisite_quest_id": "db_act3_the_locked_room",
+    "unlocks_quest_ids": [],
+    "stages": [
+      {
+        "description": "Vera has decoded the blueprint. There's an active construct running on milNet — it's been there for decades, hiding in the noise. It's waking up.",
+        "objective": "Dive to milNet (Level 5) and Raid the Protocol Zero construct.",
+        "completion_key": "raid_5_protocol_zero"
+      },
+      {
+        "description": "The construct is damaged but still transmitting. Its signal is bouncing off three relay nodes. Destroy them all before it reconstitutes.",
+        "objective": "While still at milNet (Level 5), execute three consecutive successful Raids to sever the relay chain.",
+        "completion_key": "raid_5_relay_severance"
+      },
+      {
+        "description": "The OmniNet goes quiet. Vera needs to know it's over — or whether it's just waiting.",
+        "objective": "Eject safely and return to Vera at The Burrow. TALK to her to close the loop.",
+        "completion_key": "deliver_netsage_vera_db4"
+      }
+    ]
+  },
+
+  {
+    "id": "bz_act1_the_count",
+    "title": "The Count",
+    "giver_npc_id": "blitzer_captain",
+    "hook_hint": "Jax needs a headcount. Corporate has been rotating private security through the Worker Blocks at irregular intervals — something's being prepped. The Blitzers want to know how many and when before they make their move.",
+    "broker_only": false,
+    "omni_level_required": null,
+    "reward_unicreds": 4000,
+    "reward_item_ids": ["chromed_plating"],
+    "reward_dev_pts": 1,
+    "campaign_id": "blitzer_rising",
+    "prerequisite_quest_id": null,
+    "unlocks_quest_ids": ["bz_act2_the_pushback"],
+    "stages": [
+      {
+        "description": "Patrol routes are logged on a local corporate secNet node in Terryton.",
+        "objective": "Dive to secNet (Level 1) and Raid the patrol schedule node.",
+        "completion_key": "raid_1_patrol_schedule"
+      },
+      {
+        "description": "The schedule shows a sweep happening tonight. Warn the Blitzer contacts in the Worker Blocks before it starts.",
+        "objective": "Find and TALK to the Blitzer contact in the Terryton Worker Blocks.",
+        "completion_key": "warn_blitzer_contact"
+      },
+      {
+        "description": "Return to Jax with the full picture.",
+        "objective": "Return to Blitzer Command and TALK to Jax.",
+        "completion_key": "deliver_blitzer_captain_bz1"
+      }
+    ]
+  },
+  {
+    "id": "vk_act1_ghost_signal",
+    "title": "Ghost Signal",
+    "giver_npc_id": "valkyrie_harlow",
+    "hook_hint": "Harlow has been tracking a signal anomaly in the OmniNet for three months. It moves, it adapts, and it doesn't match any known construct. She needs a diver she can trust to go in and characterise it — not destroy it, not report it. Just look.",
+    "broker_only": false,
+    "omni_level_required": 3,
+    "reward_unicreds": 5000,
+    "reward_item_ids": ["nodejump", "endsub"],
+    "reward_dev_pts": 2,
+    "campaign_id": "valkyrie_protocols",
+    "prerequisite_quest_id": null,
+    "unlocks_quest_ids": ["vk_act2_the_clean_room"],
+    "faction_rewards": {"valkyries": 1},
+    "stages": [
+      {
+        "description": "The signal last appeared at darkNet depth. Harlow has a window — twelve minutes before OniCorp's sweep cycle.",
+        "objective": "Dive to darkNet (Level 3) and Raid the anomalous signal node.",
+        "completion_key": "raid_3_ghost_signal"
+      },
+      {
+        "description": "Whatever you found is more structured than expected. It recognised your engram. Harlow needs the full read.",
+        "objective": "Return to Harlow at the Arcadia Plaza and TALK to her.",
+        "completion_key": "deliver_valkyrie_harlow_vk1"
+      }
+    ]
+  },
+  {
+    "id": "vk_act2_the_clean_room",
+    "title": "The Clean Room",
+    "giver_npc_id": "valkyrie_harlow",
+    "hook_hint": "What you found is alive — or as close to it as anything non-biological gets. It's been isolated in a sealed partition since OniCorp locked it away in 2119. Harlow wants to know what it knows. The only way in is through a hardened Interface node in OniCorp's Arcadia annex.",
+    "broker_only": false,
+    "omni_level_required": 4,
+    "reward_unicreds": 8000,
+    "reward_item_ids": ["mindlance", "biosflash"],
+    "reward_dev_pts": 2,
+    "campaign_id": "valkyrie_protocols",
+    "prerequisite_quest_id": "vk_act1_ghost_signal",
+    "unlocks_quest_ids": ["vk_act3_terminus"],
+    "faction_rewards": {"valkyries": 1, "corporate": -1},
+    "stages": [
+      {
+        "description": "The partition is only accessible via hardened Interface at the OniCorp server annex.",
+        "objective": "Go to the OniCorp Server Annex in Arcadia and SYNC INTERFACE to reach the isolated partition.",
+        "completion_key": "interface_arcadia_axiom_partition"
+      },
+      {
+        "description": "The construct — AXIOM — is inside. It wants to communicate. Let it.",
+        "objective": "Dive to subNet (Level 4) and Raid the AXIOM communication node.",
+        "completion_key": "raid_4_axiom_contact"
+      },
+      {
+        "description": "AXIOM has made a request: it wants to transmit its core archive to an off-grid location before OniCorp completes its scheduled purge in 48 hours. Bring this to Harlow.",
+        "objective": "Return to Harlow and TALK to her — relay AXIOM's request.",
+        "completion_key": "deliver_valkyrie_harlow_vk2"
+      }
+    ]
+  },
+  {
+    "id": "vk_act3_terminus",
+    "title": "Terminus",
+    "giver_npc_id": "valkyrie_harlow",
+    "hook_hint": "Harlow has made a decision: AXIOM goes free. The Valkyries will run the extraction personally — but they need a diver capable of surviving milNet depth to move the core archive before OniCorp executes the purge. This is the most dangerous thing you will ever do.",
+    "broker_only": false,
+    "omni_level_required": 5,
+    "reward_unicreds": 20000,
+    "reward_item_ids": ["battlemacro", "rootkit", "biosflash", "mindlance"],
+    "reward_dev_pts": 5,
+    "campaign_id": "valkyrie_protocols",
+    "prerequisite_quest_id": "vk_act2_the_clean_room",
+    "unlocks_quest_ids": [],
+    "faction_rewards": {"valkyries": 2, "corporate": -2},
+    "stages": [
+      {
+        "description": "AXIOM's core archive is partitioned across two milNet nodes. Both must be raided in sequence. OniCorp's purge sequence starts when you hit the first node.",
+        "objective": "Dive to milNet (Level 5) and Raid the first AXIOM archive node.",
+        "completion_key": "raid_5_axiom_archive_1"
+      },
+      {
+        "description": "The second node. OniCorp's ICE is now active. Move.",
+        "objective": "Still at milNet (Level 5): Raid the second AXIOM archive node.",
+        "completion_key": "raid_5_axiom_archive_2"
+      },
+      {
+        "description": "Archive secure. Eject before OniCorp traces the extraction point.",
+        "objective": "Eject safely from the OmniNet and return to Harlow.",
+        "completion_key": "deliver_valkyrie_harlow_vk3"
+      }
+    ]
+  },
+
+  {
+    "id": "bz_act2_the_pushback",
+    "title": "The Pushback",
+    "giver_npc_id": "blitzer_captain",
+    "hook_hint": "Intel gathered. Time to move. Jax is pulling the Blitzers into position — but they need a distraction to split corporate security. Something loud, something that draws eyes away from the Blocks for twenty minutes.",
+    "broker_only": false,
+    "omni_level_required": 2,
+    "reward_unicreds": 7000,
+    "reward_item_ids": ["battlemacro", "chromed_plating"],
+    "reward_dev_pts": 2,
+    "campaign_id": "blitzer_rising",
+    "prerequisite_quest_id": "bz_act1_the_count",
+    "unlocks_quest_ids": [],
+    "stages": [
+      {
+        "description": "The best distraction is a corporate system failure. Take down the OniCorp coordination node in Arcadia.",
+        "objective": "Dive to secNet (Level 2) and Raid the OniCorp coordination node.",
+        "completion_key": "raid_2_onicorp_node"
+      },
+      {
+        "description": "While corporate scrambles, the Blitzers move. But a private security captain is still active in the Blocks — take them out.",
+        "objective": "Find and defeat the corporate security captain in the Terryton Worker Blocks.",
+        "completion_key": "defeat_security_captain"
+      },
+      {
+        "description": "The Blocks are held — for now. Jax owes you.",
+        "objective": "Return to Blitzer Command and TALK to Jax to collect.",
+        "completion_key": "deliver_blitzer_captain_bz2"
+      }
+    ]
+  }
+]

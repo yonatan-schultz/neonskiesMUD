@@ -1,0 +1,483 @@
+[
+  {
+    "id": "earthward_hub",
+    "name": "Earthward — The Main Floor",
+    "description": "An enormous underground complex nine levels high. The vaulted ceiling vanishes into darkness two hundred feet up. Faux cobblestones litter the main floor, flanked by steel kiosks, storefronts, and neon haze. The walls hum with music from a dozen competing venues. This is Earthward — the nocturner's home.",
+    "district": "Earthward",
+    "exits": {"north": "earthward_north", "east": "earthward_market", "up": "earthward_upper", "south": "earthward_tunnel", "west": "earthward_lounge"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["ember", "civilian_1"]
+  },
+  {
+    "id": "earthward_north",
+    "name": "Earthward — Broken Wings Saloon",
+    "description": "A saloon done in ultrawhite and lavender. A dozen tables surround a mirrored dance floor flanked by two chrome bars. The lighting is low. The music is lower. This is where serious nocturners come to drink, recruit, and occasionally bleed on the floor.",
+    "district": "Earthward",
+    "exits": {"south": "earthward_hub", "east": "earthward_market", "back": "earthward_hub"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["broker_tess", "bartender_dex"]
+  },
+  {
+    "id": "earthward_market",
+    "name": "Earthward — The Perimeter Market",
+    "description": "Steel pocket doors line the perimeter wall, each fronting a different vendor. Hawkers push custom gear, questionable pharmaceuticals, and black-market cyphers. The smell of soldering flux and street food mingles in the recycled air.",
+    "district": "Earthward",
+    "exits": {"west": "earthward_hub", "north": "earthward_north", "east": "earthward_patcher"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["vendor_krix", "vendor_pharma"]
+  },
+  {
+    "id": "earthward_patcher",
+    "name": "Earthward — Hobson's Clinic",
+    "description": "A dank room half-obscured by shelves of old-world tech, most adorned with dried blood crust. One wall is a chaotic workbench. In the centre, a large patient chair that has seen better decades. Hobson hunches over a terminal when not putting people back together.",
+    "district": "Earthward",
+    "exits": {"west": "earthward_market"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["patcher_hobson"]
+  },
+  {
+    "id": "earthward_upper",
+    "name": "Earthward — Upper Balcony",
+    "description": "Third-floor balcony overlooking the Earthward main floor. Behind glass panes, exotic dancers cycle shifts. The railing is cold iron. From here you can see the whole sprawling complex below, and pick out the exits with practised eyes.",
+    "district": "Earthward",
+    "exits": {"down": "earthward_hub", "north": "earthward_hacker_den"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "earthward_hacker_den",
+    "name": "Earthward — The Burrow",
+    "description": "A cramped back room behind a decommissioned utility closet. Seven mismatched terminals line the walls, each with a dive rig and a battered crash couch. The scrambler here is amateur-built but functional — a ring of repurposed satellite relay dishes bolted to the ceiling. Serious divers work here.",
+    "district": "Earthward",
+    "exits": {"south": "earthward_upper"},
+    "omni_node": true,
+    "scrambler": true,
+    "npc_ids": ["netsage_vera"]
+  },
+  {
+    "id": "earthward_tunnel",
+    "name": "Earthward — Underground Tunnel",
+    "description": "A naturally-hewn tunnel south of the complex, an intentional labyrinth of loops and dead ends that only a regular would know. The MSM-powered emergency lighting bathes everything in eerie dark blue. Footsteps echo ahead and behind.",
+    "district": "Earthward",
+    "exits": {"north": "earthward_hub", "south": "terryton_underbelly"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "earthward_lounge",
+    "name": "Earthward — The Quiet Room",
+    "description": "A side lounge off the main floor, deliberately acoustically isolated. Muted synth music, low lighting, padded booths of worn velvet. This is where deals get made, identities get changed, and veterans decompress after long dives. No one here asks where you've been.",
+    "district": "Earthward",
+    "exits": {"east": "earthward_hub"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["lounge_regular"]
+  },
+  {
+    "id": "terryton_underbelly",
+    "name": "Terryton — The Wash",
+    "description": "The street-level underbelly of Terryton District. Cracked mag-panel roads, leaking water pipes overhead, and the persistent smell of ozone. This is gang territory — Blitzer colours painted on every surface. You're in their house now.",
+    "district": "Terryton",
+    "exits": {"north": "earthward_tunnel", "east": "terryton_market", "south": "terryton_deep", "west": "terryton_chop"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["blitzer_grunt_1", "blitzer_grunt_2"]
+  },
+  {
+    "id": "terryton_market",
+    "name": "Terryton — Street Market",
+    "description": "A semi-legal open-air market under a corrugated steel awning. Everything from old-world petrol cans to military-spec plasma coils. If it can't be found here, it probably doesn't exist. The vendors ask no questions.",
+    "district": "Terryton",
+    "exits": {"west": "terryton_underbelly", "north": "downtown_junction", "east": "terryton_alley"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["vendor_blackmarket"]
+  },
+  {
+    "id": "terryton_deep",
+    "name": "Terryton — Deep Wash",
+    "description": "The deeper warrens of Terryton, where the Blitzer gang's influence is absolute. A converted warehouse serves as their informal headquarters. Guards watch every approach. The air tastes of mag-burn and trouble.",
+    "district": "Terryton",
+    "exits": {"north": "terryton_underbelly", "east": "terryton_blitzer_hq"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["blitzer_lieutenant"]
+  },
+  {
+    "id": "terryton_chop",
+    "name": "Terryton — Mech's Chop Shop",
+    "description": "A cavernous garage crammed with vehicle carcasses in various states of disassembly. MSM-powered arc welders throw blue light across chrome and rust. The smell of singed metal is pervasive. Mech knows more about vehicle combat than the military.",
+    "district": "Terryton",
+    "exits": {"east": "terryton_underbelly", "south": "terryton_garages"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["mechanic_mech"]
+  },
+  {
+    "id": "terryton_alley",
+    "name": "Terryton — The Slit",
+    "description": "A narrow alley running east of the street market, barely wide enough for two people. Graffiti covers every surface — Blitzer tags, warning glyphs, and the occasional OmniNet address scrawled in phospho-ink. Eyes watch from second-storey windows.",
+    "district": "Terryton",
+    "exits": {"west": "terryton_market", "north": "terryton_residential"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["blitzer_scout"]
+  },
+  {
+    "id": "terryton_residential",
+    "name": "Terryton — Worker Blocks",
+    "description": "A cluster of low-rise habblocks in the northern edge of Terryton. Washing lines between windows, the smell of real cooking, children's noise from inside. Ordinary people trying to live ordinary lives in a district that belongs to a gang. Someone here knows something they shouldn't.",
+    "district": "Terryton",
+    "exits": {"south": "terryton_alley"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["informant_rhen", "blitzer_contact", "security_captain"]
+  },
+  {
+    "id": "terryton_blitzer_hq",
+    "name": "Terryton — Blitzer Command",
+    "description": "The inner sanctum of the Blitzers. A reinforced warehouse converted into a war room: tactical maps on every wall, mag-locked weapon racks, the hum of a private OmniNet antenna array. This is where the captain operates. Entering uninvited is an act of war.",
+    "district": "Terryton",
+    "exits": {"west": "terryton_deep"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["blitzer_captain"]
+  },
+  {
+    "id": "terryton_garages",
+    "name": "Terryton — South Garages",
+    "description": "A row of rental garages beneath the Terryton overpasses. Half of them are legitimate storage. The other half contain things that should not be stored. The corrugated steel doors are rusted but solid. A lone worker moves between units with a cargo sled.",
+    "district": "Terryton",
+    "exits": {"north": "terryton_chop"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["garage_worker"]
+  },
+  {
+    "id": "downtown_junction",
+    "name": "Downtown — Syndicate Junction",
+    "description": "A six-lane intersection flanked by white steel habblocks. A thousand working stiffs funnel through here during shift change. Security cameras abound on every corner. The neon above advertises luxury you'll never afford. One of the main arteries of Rook City.",
+    "district": "Downtown",
+    "exits": {"south": "terryton_market", "north": "downtown_cyber", "east": "delmont_strip", "west": "downtown_broker", "up": "downtown_plaza"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["civilian_corp", "rcpd_officer"]
+  },
+  {
+    "id": "downtown_cyber",
+    "name": "Downtown — Bacchanalia Cybercafe",
+    "description": "A mid-tier cybercafe with a retro-neon aesthetic and twenty terminal booths, each with a proper crash couch and industrial-grade scrambler. The staff ask nothing. The prices are reasonable. The hazard re-rolls are genuine. A favourite haunt for anyone needing to dive clean.",
+    "district": "Downtown",
+    "exits": {"south": "downtown_junction", "east": "downtown_broker", "north": "downtown_transit", "west": "downtown_arcology"},
+    "omni_node": true,
+    "scrambler": true,
+    "npc_ids": ["cafe_staff"]
+  },
+  {
+    "id": "downtown_broker",
+    "name": "Downtown — Broker Row",
+    "description": "A nondescript corridor of office fronts, each one behind a buzzer and a reinforced door. Three of the doors here lead to legitimate consulting firms. The fourth, at the end, has a small brass plate that reads only 'Consultancy Services'. This is where brokers work.",
+    "district": "Downtown",
+    "exits": {"east": "downtown_junction", "south": "downtown_cyber", "west": "downtown_underpass"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["broker_felix"]
+  },
+  {
+    "id": "downtown_plaza",
+    "name": "Downtown — Syndicate Plaza",
+    "description": "A rooftop plaza above the Junction, accessible by mag-lift. Clean, corporate, surveilled. Holographic adverts cycle in the air. A handful of corp workers eat lunch on white benches. From here you can see the sweep of Rook City's skyline — Arcadia's spires to the east, New Horizon's smoke to the west.",
+    "district": "Downtown",
+    "exits": {"down": "downtown_junction", "north": "downtown_newsroom"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "downtown_newsroom",
+    "name": "Downtown — Rook City Wire",
+    "description": "The editorial floor of Rook City's largest independent news feed. Terminals packed with half-written stories. Screens show live secNet feeds. The smell of bad coffee and old tension. Someone here is sitting on a story that could shake the city — if they have the nerve to run it.",
+    "district": "Downtown",
+    "exits": {"south": "downtown_plaza"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["news_editor"]
+  },
+  {
+    "id": "downtown_transit",
+    "name": "Downtown — Mag-Rail Platform Seven",
+    "description": "An elevated mag-rail platform, one of forty linking Rook City's districts. The rail runs every three minutes — if you know the schedule. The platform is monitored by a single transit guard and two fixed cameras. People move through quickly. Nobody lingers unless they're waiting, or hiding.",
+    "district": "Downtown",
+    "exits": {"south": "downtown_cyber"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["transit_guard"]
+  },
+  {
+    "id": "downtown_arcology",
+    "name": "Downtown — Pinnacle Arcology Lobby",
+    "description": "The ground-floor lobby of a mid-tier arcology tower — a self-contained vertical city. Forty floors of residential units, commercial space, and private security above. The lobby itself is a cavernous atrium of recycled marble and artificial sunlight panels. Security is present but not aggressive. Yet.",
+    "district": "Downtown",
+    "exits": {"east": "downtown_cyber"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["arcology_concierge"]
+  },
+  {
+    "id": "downtown_underpass",
+    "name": "Downtown — Western Underpass",
+    "description": "The underside of the Junction's western flyover. Permanent shadow. Water drips from old concrete seams. A makeshift market operates here after dark — no questions, no taxes, no cameras. The kind of place where the price list is spoken, not written.",
+    "district": "Downtown",
+    "exits": {"east": "downtown_broker"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["underpass_dealer"]
+  },
+  {
+    "id": "delmont_strip",
+    "name": "Delmont — The Strip",
+    "description": "Delmont is middle-class Rook City — the strip here feels almost civilised. Clinics, repair shops, and a decent noodle bar. The mag-panels on the road work. The streetlights are functional. By Rook City standards this is practically pastoral.",
+    "district": "Delmont",
+    "exits": {"west": "downtown_junction", "north": "delmont_clinic", "east": "arcadia_gate", "south": "delmont_park"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["noodle_vendor"]
+  },
+  {
+    "id": "delmont_clinic",
+    "name": "Delmont — Patcher's Row",
+    "description": "A legitimate medical strip — as legitimate as anything gets in 2150. Three patcher clinics operate side by side. The one on the left is cheapest, the one on the right is cleanest. The middle one has the best rep for serious neuralnet work.",
+    "district": "Delmont",
+    "exits": {"south": "delmont_strip", "north": "delmont_residential", "east": "delmont_repair", "west": "delmont_school"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["patcher_lisette"]
+  },
+  {
+    "id": "delmont_park",
+    "name": "Delmont — Centenary Park",
+    "description": "One of the last green spaces in the district — a pocket park with real grass and two ancient oak-analogues, their bark chrome-plated to resist the acid rain. Families sit here on good days. On bad days, it's just another shortcut. A vendor sells drinks from a cart by the gate.",
+    "district": "Delmont",
+    "exits": {"north": "delmont_strip", "east": "delmont_cafe"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["park_vendor"]
+  },
+  {
+    "id": "delmont_cafe",
+    "name": "Delmont — The Meridian",
+    "description": "A neighbourhood cafe with genuine reclaimed-wood furniture and handwritten menus. The coffee is real. The owner knows every regular by name and every stranger by face. A place to think, a place to meet, a place to be overheard if you're not careful.",
+    "district": "Delmont",
+    "exits": {"west": "delmont_park", "north": "delmont_market"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["cafe_owner"]
+  },
+  {
+    "id": "delmont_market",
+    "name": "Delmont — Covered Market",
+    "description": "A covered arcade market, proper and licensed. Fresh produce, licensed hardware, refurbished gear — all priced fairly. Clean stalls, actual signage, no one trying to sell you something that was someone else's yesterday. The kind of market that exists in every district but Terryton.",
+    "district": "Delmont",
+    "exits": {"south": "delmont_cafe"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["market_vendor_2"]
+  },
+  {
+    "id": "delmont_residential",
+    "name": "Delmont — Residency Block C",
+    "description": "A clean, functional hab block north of the clinic strip. Six storeys, maintained lifts, working door locks. The kind of place where people raise children and pretend the rest of the city isn't happening. The walls are thin enough to hear everything.",
+    "district": "Delmont",
+    "exits": {"south": "delmont_clinic"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "delmont_repair",
+    "name": "Delmont — Okim's Workshop",
+    "description": "A licensed tech workshop specialising in civilian gear repair and modification. Shelves of parts, a workbench with a clean press, and the smell of flux. Okim handles everything from personal electronics to low-grade implant calibration — no military hardware.",
+    "district": "Delmont",
+    "exits": {"west": "delmont_clinic"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["repair_tech"]
+  },
+  {
+    "id": "delmont_school",
+    "name": "Delmont — Community Learning Centre",
+    "description": "A converted hab unit repurposed as a learning centre — one of several civic spaces kept running by Delmont's community board. Holographic display walls cycle educational content. A few residents attend evening sessions. The smell of recycled air and chalk analogue.",
+    "district": "Delmont",
+    "exits": {"east": "delmont_clinic"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "arcadia_gate",
+    "name": "Arcadia — The Gate",
+    "description": "The checkpoint between Delmont and Arcadia. Two RCPD officers in corporate-polished armour scan your engram automatically as you pass. They say nothing. They see everything. The spires of Arcadia gleam behind them — Null money, corp money, old money.",
+    "district": "Arcadia",
+    "exits": {"west": "delmont_strip", "north": "arcadia_tower", "east": "arcadia_security"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["rcpd_checkpoint"]
+  },
+  {
+    "id": "arcadia_tower",
+    "name": "Arcadia — Lamberta Heights Atrium",
+    "description": "The lobby of one of Arcadia's premier residential towers. Marble-polished synth-stone floors. Artwork in glass cases that are probably worth more than your life. A reception NPC runs interference for the residents. This is old-world wealth re-styled for 2150.",
+    "district": "Arcadia",
+    "exits": {"south": "arcadia_gate", "north": "arcadia_penthouse", "east": "arcadia_plaza", "west": "arcadia_corporate"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["corp_receptionist"]
+  },
+  {
+    "id": "arcadia_security",
+    "name": "Arcadia — District Security Post",
+    "description": "A compact RCPD security post east of the gate. Armoured glass walls. Live feeds from two dozen cameras across Arcadia. A duty officer monitors everything that moves. The post doubles as a deterrent — visible from the main gate and the plaza.",
+    "district": "Arcadia",
+    "exits": {"west": "arcadia_gate"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["arcadia_guard"]
+  },
+  {
+    "id": "arcadia_penthouse",
+    "name": "Arcadia — Penthouse Level",
+    "description": "The top-floor residential corridor of Lamberta Heights. Quiet as a tomb. Every door here costs more per month than most nocturners see in a year. The hallway smells of clean air — actual filtered air, the real thing. Security cameras track every step.",
+    "district": "Arcadia",
+    "exits": {"south": "arcadia_tower"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "arcadia_plaza",
+    "name": "Arcadia — Spire Plaza",
+    "description": "A polished public plaza between the towers of Arcadia, open to the sky — or what passes for sky here: a carefully calibrated atmospheric dome of blue-grey haze. Fountains of treated water run in geometric channels. Corp workers take lunch meetings on the white benches.",
+    "district": "Arcadia",
+    "exits": {"west": "arcadia_tower", "north": "arcadia_park"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["corp_exec", "valkyrie_harlow"]
+  },
+  {
+    "id": "arcadia_park",
+    "name": "Arcadia — Executive Park",
+    "description": "A manicured green space reserved for Arcadia residents and corp employees. No admission for the district-less. The trees are real. The grass is maintained by micro-drones you can barely see. A peaceful place to have a meeting that should not be on any official record.",
+    "district": "Arcadia",
+    "exits": {"south": "arcadia_plaza"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "arcadia_corporate",
+    "name": "Arcadia — OniCorp Satellite Office",
+    "description": "A sleek one-floor corporate office inside the Lamberta complex. Glass walls, standing desks, no chairs — productivity over comfort. Three workstations are always occupied. The far door, marked RESTRICTED, leads to the server annex. A senior executive works from the corner pod.",
+    "district": "Arcadia",
+    "exits": {"east": "arcadia_tower", "north": "arcadia_server"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "arcadia_server",
+    "name": "Arcadia — OniCorp Server Annex",
+    "description": "A refrigerated server room behind a biometric lock. Floor-to-ceiling rack units hum in tight formation. Blue indicator lights pulse in the dark. The air is cold enough to see your breath. This is a hardened node — the kind that fights back.",
+    "district": "Arcadia",
+    "exits": {"south": "arcadia_corporate"},
+    "omni_node": true,
+    "scrambler": false,
+    "hardened_node": true,
+    "npc_ids": []
+  },
+  {
+    "id": "new_horizon_factory",
+    "name": "New Horizon — Processing Plant Seven",
+    "description": "One of New Horizon District's industrial recycling facilities. The size of a city block. MSM recycling kiosks line one wall — feed them scrap, get compressed MSM pellets. The workers look exhausted. The machinery looks hungry. The foreman looks angry.",
+    "district": "New Horizon",
+    "exits": {"south": "terryton_underbelly", "north": "new_horizon_yard", "east": "new_horizon_lab", "west": "new_horizon_loading"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["plant_foreman"]
+  },
+  {
+    "id": "new_horizon_yard",
+    "name": "New Horizon — Plant Yard",
+    "description": "The sprawling outdoor yard behind Plant Seven. Stacks of compressed scrap waiting to be processed. Cargo sleds and industrial loaders move between rows of material in a slow mechanical ballet. The smell of burnt metal is ever-present. Noise is constant.",
+    "district": "New Horizon",
+    "exits": {"south": "new_horizon_factory", "north": "new_horizon_power", "west": "new_horizon_waste"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["yard_worker"]
+  },
+  {
+    "id": "new_horizon_lab",
+    "name": "New Horizon — Research Annex",
+    "description": "Tucked behind Plant Seven's eastern wall, the research annex is a relic of an earlier era when New Horizon attracted corp investment. The equipment is dated but functional. A scientist works here alone, running unauthorised experiments on salvaged biologics. The door is unlocked but should not be.",
+    "district": "New Horizon",
+    "exits": {"west": "new_horizon_factory", "east": "new_horizon_gate"},
+    "omni_node": true,
+    "scrambler": false,
+    "npc_ids": ["lab_scientist"]
+  },
+  {
+    "id": "new_horizon_loading",
+    "name": "New Horizon — Loading Bay",
+    "description": "The western loading bay of Plant Seven. Mag-locks on the bay doors. A cargo manifest terminal by the main doors — currently showing a discrepancy nobody has reported. Freight crates stamped with corporate sigils that don't quite match any registered company.",
+    "district": "New Horizon",
+    "exits": {"east": "new_horizon_factory", "north": "new_horizon_residential"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "new_horizon_power",
+    "name": "New Horizon — MSM Power Relay",
+    "description": "A dense cluster of MSM capacitor banks and power relays that feed the entire district's grid. The hum here is physical — you feel it in your teeth. Engineers rotate through on six-hour shifts. If something went wrong here, half of New Horizon would go dark.",
+    "district": "New Horizon",
+    "exits": {"south": "new_horizon_yard"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["power_engineer"]
+  },
+  {
+    "id": "new_horizon_waste",
+    "name": "New Horizon — Waste Processing Canal",
+    "description": "A concrete-lined channel carrying processed waste output from the plant. Dark water moves slowly under grated walkways. The smell is industrial but not toxic — officially. Scavengers work the banks for salvageable material the main process misses.",
+    "district": "New Horizon",
+    "exits": {"east": "new_horizon_yard"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["waste_scavenger"]
+  },
+  {
+    "id": "new_horizon_residential",
+    "name": "New Horizon — Worker Habblock Row",
+    "description": "Four identical grey habblocks housing Plant Seven's permanent workforce. Basic amenities — functional if not comfortable. Children play on the concrete between blocks. Old-timers sit at windows watching the yard. A community that has learned to not notice certain things.",
+    "district": "New Horizon",
+    "exits": {"south": "new_horizon_loading"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": []
+  },
+  {
+    "id": "new_horizon_gate",
+    "name": "New Horizon — Eastern District Gate",
+    "description": "The east-facing gate out of New Horizon District. A security checkpoint staffed by a single private guard, working for the plant's corporate owner. ID checks happen but are cursory. The gate is supposed to prevent unauthorised entry — it is less effective at preventing exit.",
+    "district": "New Horizon",
+    "exits": {"west": "new_horizon_lab"},
+    "omni_node": false,
+    "scrambler": false,
+    "npc_ids": ["nh_gate_guard"]
+  }
+]
